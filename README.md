@@ -16,10 +16,9 @@
 
 ### 🙋‍♂️ About me
 
-- 🤖 I build things for the web, from the database to the UI
-- 🔭 Currently working on **[Penzack](https://penzack.com/)**
-- 🌱 Always learning something new
-- 📫 Reach me at **[caique.h@hotmail.com](mailto:caique.h@hotmail.com)**
+I'm a Full Stack Software Engineer with 5+ years of experience, based in Itanhaém, Brazil. I work as a Frontend Engineer at **[Penzack](https://penzack.com/)**, building with React, Next.js and TypeScript, and I've also worked with Node.js, Go and Ruby on Rails on products that grew to thousands of users. I care about well-tested, observable and maintainable code, and I use AI to move faster without giving up quality. Outside of work, I'm building Planus, a shared-finance app for couples and families.
+
+📫 Reach me at **[caique.h@hotmail.com](mailto:caique.h@hotmail.com)**
 
 ---
 
