@@ -6,7 +6,6 @@
 
 <p>
 <a href="mailto:caique.h@hotmail.com"><img src="https://img.shields.io/badge/Email-caique.h%40hotmail.com-488BE6?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-<a href="https://penzack.com/"><img src="https://img.shields.io/badge/Working%20on-Penzack-1a1b27?style=for-the-badge&logo=rocket&logoColor=white" alt="Penzack" /></a>
 <img src="https://komarev.com/ghpvc/?username=carlosh-dev&style=for-the-badge&color=488BE6&label=Profile+views" alt="Profile views" />
 </p>
 
